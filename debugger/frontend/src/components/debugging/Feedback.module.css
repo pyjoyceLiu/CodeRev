@@ -1,0 +1,109 @@
+.buttonGroup {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* 通用按鈕樣式 */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Refresh 按鈕 */
+.refreshButton {
+  background-color: #1FAA59;
+  color: white;
+}
+.refreshButton:active {
+  transform: scale(0.95);
+}
+.refreshButton:disabled {
+  background-color: #C3E6CB;
+  cursor: not-allowed;
+}
+
+/* Help 按鈕 */
+.helpButton {
+  background-color: #0057D9;
+  color: white;
+}
+.helpButton:hover {
+  background-color: #0047B5;
+}
+.helpButton:disabled {
+  background-color: #A5B8D9;
+  cursor: not-allowed;
+}
+.helpButton.loading {
+  opacity: 0.6;
+}
+
+/* GPT 回饋區域 */
+.gptFeedback {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.feedbackActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Like / Dislike 基本樣式 */
+.likeButton, .dislikeButton {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* 選中時的樣式 */
+.likeButton.selected {
+  background-color: #28a745;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 8px rgba(40, 167, 69, 0.5);
+}
+
+.dislikeButton.selected {
+  background-color: #dc3545;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 8px rgba(220, 53, 69, 0.5);
+}
+
+/* 當另一個按鈕被選擇時，未選擇的按鈕變灰 */
+.likeButton.disabled, .dislikeButton.disabled {
+  background-color: #e0e0e0;
+  color: #666;
+  cursor: not-allowed;
+}
+
+/* 滑鼠懸停效果 */
+.likeButton:hover {
+  background-color: #28a745;
+}
+
+.dislikeButton:hover {
+  background-color: #dc3545;
+}
+
+/* 按下縮小效果 */
+.likeButton:active, .dislikeButton:active {
+  transform: scale(0.95);
+}
+
+/* 錯誤訊息 */
+.error {
+  margin-top: 10px;
+  color: #ff4d4f;
+}

@@ -1,0 +1,71 @@
+/* Header 容器 */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4f4f4;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  /* 左側導航按鈕 */
+  .headerLeft {
+    display: flex;
+    gap: 10px;
+  }
+  
+  /* Tab 按鈕 */
+  .tabButton {
+    padding: 5px 10px;
+    border: none;
+    background-color: #ddd;
+    color: #333;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .tabButton:hover {
+    background-color: #bbb;
+  }
+  
+  .tabButton.active {
+    background-color: #007bff;
+    color: #fff;
+  }
+  
+  /* 右側學生信息與登出按鈕 */
+  .headerRight {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .studentInfo {
+    font-size: 14px;
+    color: #333;
+  }
+  
+  .studentInfoPlaceholder {
+    font-size: 14px;
+    color: #aaa;
+    font-style: italic;
+  }
+  
+  /* Logout 按鈕 */
+  .logoutButton {
+    padding: 5px 10px;
+    background-color: #ff4d4f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .logoutButton:hover {
+    background-color: #ff7875;
+  }
+  

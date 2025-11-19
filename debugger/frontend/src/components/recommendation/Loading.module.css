@@ -1,0 +1,38 @@
+/* 加載容器 */
+.loadingContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; /* 全屏高度 */
+    background-color: #f9f9f9; /* 背景色 */
+    color: #555; /* 字體顏色 */
+  }
+  
+  /* 旋轉動畫 */
+  .spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #ccc;
+    border-top-color: #007bff; /* 主色調 */
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 20px;
+  }
+  
+  /* 文字樣式 */
+  p {
+    font-size: 16px;
+    margin: 0;
+  }
+  
+  /* 定義旋轉動畫 */
+  @keyframes spin {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  

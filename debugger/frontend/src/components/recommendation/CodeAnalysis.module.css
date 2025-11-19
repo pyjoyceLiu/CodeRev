@@ -1,0 +1,53 @@
+.codeAnalysis {
+  margin: 20px;
+}
+
+.note {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  overflow: hidden; /* 防止內容溢出 */
+}
+
+.codeContainer {
+  display: flex;
+  flex-wrap: wrap; /* 小螢幕時允許換行 */
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.codeBlock {
+  flex: 1;
+  min-width: 300px; /* 避免程式碼區塊被擠壓 */
+  max-width: 48%; /* 讓兩個區塊保持等寬 */
+}
+
+.errorCode, .fixedCode {
+  padding: 10px;
+  border-radius: 5px;
+  white-space: pre-wrap;
+  overflow-x: auto; /* 允許程式碼區塊滾動 */
+  font-family: "Courier New", Courier, monospace;
+  max-width: 100%; /* 限制程式碼區塊最大寬度 */
+}
+
+.errorCode {
+  background-color: #ffe6e6; /* 錯誤程式碼背景淺紅色 */
+}
+
+.fixedCode {
+  background-color: #e6ffe6; /* 修正程式碼背景淺綠色 */
+}
+
+.explanation {
+  margin-top: 15px;
+}
+
+h4, h5 {
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.6;
+}

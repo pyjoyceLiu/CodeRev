@@ -1,0 +1,47 @@
+.errorStats {
+    margin: 20px 0;
+  }
+  
+  .errorStats h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .errorTable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+  }
+  
+  .errorTable th,
+  .errorTable td {
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+  
+  .errorTable th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+  }
+  
+  .errorTable tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .loading {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .error {
+    font-size: 14px;
+    color: red;
+  }
+  
+  .noData {
+    font-size: 14px;
+    color: #999;
+  }
+  

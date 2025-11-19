@@ -1,0 +1,27 @@
+/* 主容器 */
+.codeView {
+  margin-bottom: 20px;
+}
+
+/* 程式碼區域與錯誤訊息 */
+.codeSection, .errorSection {
+  margin: 10px 0;
+}
+
+.code, .errorMessage {
+  background-color: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  border: 1px solid #ddd;
+  overflow-x: auto;
+  white-space: pre-wrap; /* 自動換行 */
+}
+
+.noCodeMessage {
+  color: #888;
+  font-style: italic;
+  margin-top: 10px;
+}

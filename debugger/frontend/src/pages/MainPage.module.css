@@ -1,0 +1,40 @@
+/* MainPage 容器 */
+.mainPage {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  min-width: 1000px; /* 最小寬度，避免內容壓縮過小 */
+  margin: 0 auto; /* 置中對齊 */
+  background-color: #ffffff;
+}
+
+/* 主內容區域 */
+.content {
+  display: flex;
+  flex: 1;
+  height: calc(100vh - 60px); /* 減去 Header 的高度 */
+}
+
+/* Sidebar 區域 */
+.sidebar {
+  width: 300px;
+  background-color: #f5f5f5;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+/* 中間 ProblemView 區域 */
+.problemView {
+  flex: 2; /* 區域比例 */
+  background-color: #ffffff;
+  overflow-y: auto;
+}
+
+/* 右側 Feedback 區域 */
+.feedback {
+  flex: 1; /* 區域比例 */
+  padding: 20px;
+  background-color: #fafafa;
+  border-left: 1px solid #ddd;
+  overflow-y: auto;
+}

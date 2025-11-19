@@ -1,0 +1,40 @@
+{
+    "concepts": [
+        "C1",
+        "C2"
+    ],
+    "content": {
+        "lecture_notes": [
+            {
+                "error_type": "Runtime Error",
+                "original_code": "H = input()\nW = input()\nprint(H*W)",
+                "fixed_code": "H = int(input(\"Enter a number for H: \"))\nW = int(input(\"Enter a number for W: \"))\nprint(H * W)",
+                "explanation": "錯誤主要在於沒有正確處理輸入的資料型態，因為 input() 函數返回的值為字串類型，直接進行相乘運算會引發 Runtime Error。修正後，將使用者的輸入轉換為整數類型，並且能夠正確計算長方形的面積。修正後的程式碼增加了資料型態的處理，使得運算過程合法且不會發生錯誤。"
+            },
+            {
+                "error_type": "Compiler Error",
+                "original_code": "name = input(\nprint(\"My name is\", name + \".\")",
+                "fixed_code": "name = input(\"Enter your name: \")\nprint(\"My name is\", name + \".\")",
+                "explanation": "這段程式碼在 input() 函數呼叫時缺少了一個閉合的括號，導致語法錯誤。修正後，補上了必要的括號，讓程式碼可以正確執行。此外，也增加了提示文字，使得使用者能夠了解需要輸入什麼樣的內容，這提升了程式的可讀性與友好性。"
+            }
+        ],
+        "exercises": [
+            {
+                "description": "請編寫程式以計算長方形的面積。你需要從使用者那裡獲取長度(length)和寬度(width)的輸入，並計算面積。在 <FILL_IN> 處填入適當的語法，以確保計算過程不會發生 Runtime Error。",
+                "template": "length = input(\"Enter the length of the rectangle: \")\nwidth = input(\"Enter the width of the rectangle: \")\narea = <FILL_IN>\nprint(\"The area of the rectangle is:\", area)",
+                "solution": [
+                    "int(length) * int(width)"
+                ],
+                "explanation": "在這個練習中，`length` 和 `width` 透過 input() 函數接收使用者的輸入，但這些輸入預設為字串類型。為了能夠進行數學運算（計算面積），必須將這些字串轉換為整數。因此，填空處的正確答案是 `int(length) * int(width)`，這樣才能避免發生類似於之前 Runtime Error 的型別錯誤。"
+            },
+            {
+                "description": "請修正顯示使用者輸入的數字平方的程式碼。在 <FILL_IN> 處填入適當的語法，確保不會發生 Compiler Error。",
+                "template": "number = input(\"Enter a number: <FILL_IN>\nsquare = int(number) ** 2\nprint(\"The square of the number is:\", square)",
+                "solution": [
+                    ")"
+                ],
+                "explanation": "此練習的重點在於填入缺的閉合括號。`input()` 函數的語法要求開放的括號必須有相對應的閉合括號，若不添加閉合括號將導致 Compiler Error。正確填入 `)` 可以使程式語法正確，從而執行並計算數字的平方，避免運行時發生語法錯誤。"
+            }
+        ]
+    }
+}

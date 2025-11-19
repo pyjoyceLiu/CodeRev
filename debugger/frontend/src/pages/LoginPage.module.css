@@ -1,0 +1,64 @@
+/* 整體容器 */
+.loginPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #7cb5f2, #d4ecf1);
+  font-family: Arial, sans-serif;
+}
+
+/* 表單樣式 */
+.form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 300px;
+}
+
+/* 標題樣式 */
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* 輸入框樣式 */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* 按鈕樣式 */
+.button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background: #0056b3;
+}
+
+.button:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+/* 錯誤訊息樣式 */
+.error {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+}

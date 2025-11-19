@@ -1,0 +1,43 @@
+  .sidebar {
+    width: 250px; /* 固定寬度 */
+    background-color: #f5f5f5; /* 背景顏色：淺灰色 */
+    padding: 20px; /* 內邊距 */
+    border-right: 1px solid #ccc; /* 分隔線 */
+  }
+
+  .title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  .weekList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .weekItem {
+    font-size: 16px; /* 字體大小 */
+    font-weight: bold; /* 字體加粗 */
+    margin: 10px 0; /* 上下邊距 */
+    cursor: pointer; /* 滑鼠懸停變為手指 */
+    padding: 10px 15px; /* 內邊距 */
+    border-radius: 5px; /* 圓角邊框 */
+    text-align: center;
+    transition: background-color 0.3s ease; /* 背景色過渡效果 */
+  }
+  
+  .weekItem:hover {
+    background-color: #f1f1f1;
+    border-color: #007bff;
+    color: #007bff;
+  }
+  
+  .weekItem.active {
+    background-color: #007bff;
+    color: #fff;
+    border-color: #007bff;
+  }
+  
