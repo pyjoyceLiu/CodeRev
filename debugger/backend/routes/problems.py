@@ -9,7 +9,6 @@ def list_problems_by_chapter(chapter_id):
     try:
         start_time = request.args.get('start_time')  # 格式：YYYY-MM-DDTHH:MM:SS
         end_time = request.args.get('end_time')      # 格式：YYYY-MM-DDTHH:MM:SS
-        print('##########', start_time)
         problems = get_problems_by_chapter(chapter_id, start_time=start_time, end_time=end_time)
         return jsonify(problems)
     except Exception as e:

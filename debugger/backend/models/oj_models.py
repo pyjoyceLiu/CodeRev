@@ -50,18 +50,20 @@ def get_problems_by_chapter(chapter_id, start_time=None, end_time=None):
             start_time = datetime.fromisoformat(start_time)
         if end_time and isinstance(end_time, str):
             end_time = datetime.fromisoformat(end_time)
-
+        if chapter_id == 'C1':
+            print('##########', Problem._id)
         # 查詢符合條件的題目
         problems = (
             session.query(Problem._id, Problem.title, Problem.create_time)
             .filter(
                 and_(
                     Problem._id.like(f"{chapter_id}_%"),
-                    or_(
-                        Problem._id.like(f"{chapter_id}_P_"),
-                        Problem._id.like(f"{chapter_id}_A_"),
-                        Problem._id.like(f"{chapter_id}_E_")
-                    ),
+                    # or_(
+                    #     Problem._id.like(f"{chapter_id}_P_"),
+                    #     Problem._id.like(f"{chapter_id}_A_"),
+                    #     Problem._id.like(f"{chapter_id}_E_"),
+                    #     Problem._id.like(f"{chapter_id}_1_")
+                    # ),
                     Problem.create_time >= start_time,  # 篩選開始時間
                     Problem.create_time <= end_time if end_time else True,  # 篩選結束時間（可選）
                 )
@@ -69,7 +71,6 @@ def get_problems_by_chapter(chapter_id, start_time=None, end_time=None):
             .order_by(Problem._id.asc())
             .all()
         )
-
         # 返回結果
         return [{"_id": p._id, "title": p.title, "create_time": p.create_time.isoformat()} for p in problems]
     finally:

@@ -8,14 +8,15 @@ const chapters = [
   { id: "C3", title: "Chapter 3: List串列資料型態" },
   { id: "C4", title: "Chapter 4: if條件判斷" },
   { id: "C5", title: "Chapter 5: for迴圈" },
-  { id: "C6", title: "Chapter 6: while迴圈" },  
+  { id: "C6", title: "Chapter 6: while迴圈" },
   // { id: "C7", title: "Chapter 7: Set" },
   // { id: "C8", title: "Chapter 8: Tuple" },
   { id: "C7", title: "Chapter 7: dict字典" },
   { id: "C8", title: "Chapter 8: 函式定義與應用" },
+  { id: "P1", title: "西洋棋" },
 ];
 
-function Sidebar({ onProblemSelect , base_url}) {
+function Sidebar({ onProblemSelect, base_url }) {
   const [problems, setProblems] = useState({});
   const [expanded, setExpanded] = useState({});
 
@@ -25,7 +26,7 @@ function Sidebar({ onProblemSelect , base_url}) {
       for (const chapter of chapters) {
         try {
           const response = await axios.get(
-             `${base_url}/problems/chapter/${chapter.id}`
+            `${base_url}/problems/chapter/${chapter.id}`
           );
           fetchedProblems[chapter.id] = response.data;
         } catch (error) {
